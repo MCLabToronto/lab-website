@@ -298,6 +298,27 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
+- id: scholar:682b56f800450d6b
+  title: Suicidality in Autistic Adults Accessing Psychiatric Emergency Care
+  authors:
+  - CHJ Lee
+  - V Courchesne
+  - LLY Man
+  - M Frayne
+  - C Castelino
+  - C Pace-Tonna
+  - '...'
+  publisher: ''
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-_m-7XAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-_m-7XAAAAAJ:Y0pCki6q_DkC
+  type: paper
+  lab_members:
+  - Carleigh Pace-Tonna
+  - Meng-Chuan Lai
+  scholar_ids:
+  - -_m-7XAAAAAJ
+  - G_U8QgMAAAAJ
 - id: scholar:55ddb9b849198285
   title: 'Subtle and unseen: Understanding the nuanced autism profiles in female individuals'
   authors:
@@ -451,6 +472,23 @@
   - Ingrid Tien
   scholar_ids:
   - CCe8U1wAAAAJ
+- id: scholar:ec22e29e24e55da0
+  title: 'Natural-cause mortality among autistic individuals by age at autism diagnosis and sex: a population-based cohort study'
+  authors:
+  - YC Chuang
+  - MC Lai
+  - YJ Huang
+  - SS Su
+  - CJ Kuo
+  publisher: The Lancet Regional Health–Western Pacific 76, 2026
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:YB4bud6kWLwC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
 - id: scholar:e62a77e806e9fe8c
   title: Mapping brain growth and sex differences across prenatal to postnatal development
   authors:
@@ -2847,7 +2885,7 @@
   publisher: INSAR 2024, 2024
   date: '2024-01-01'
   year: '2024'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:otzGkya1bYkC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:otzGkya1bYkC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -2902,7 +2940,7 @@
   publisher: INSAR 2024, 2024
   date: '2024-01-01'
   year: '2024'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:hvmnpdAuIbkC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:hvmnpdAuIbkC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -5111,7 +5149,7 @@
   publisher: Center for Open Science, 2021
   date: '2021-01-01'
   year: '2021'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:LI9QrySNdTsC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:LI9QrySNdTsC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -5392,7 +5430,7 @@
   publisher: Cerebral Cortex 31 (7), 3338-3352, 2021
   date: '2021-01-01'
   year: '2021'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:KUbvn5osdkgC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:KUbvn5osdkgC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -7389,25 +7427,6 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
-- id: scholar:0294772aa82b5284
-  title: 'Putting on my best normal: Social camouflaging in adults with autism spectrum conditions, journal of autism and developmental disorders'
-  authors:
-  - L Hull
-  - KV Petrides
-  - C Allison
-  - P Smith
-  - S Baron-Cohen
-  - MC Lai
-  - W Mandy
-  publisher: ''
-  date: '2017-01-01'
-  year: '2017'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:ZqE1mSdD_DYC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:2841819d8ecef277
   title: 'Psychosis in autism: comparison of the features of both conditions in a dually affected cohort'
   authors:
@@ -7582,7 +7601,7 @@
   publisher: Jama Psychiatry 74 (4), 329-338, 2017
   date: '2017-01-01'
   year: '2017'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:b0M2c_1WBrUC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:b0M2c_1WBrUC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -9228,19 +9247,6 @@
   - Carleigh Pace-Tonna
   scholar_ids:
   - -_m-7XAAAAAJ
-- id: scholar:91d89e4a4b07b394
-  title: Lombardo MV Ruigrok AN Chakrabarti B. Auyeung B. Szatmari P. et al (2017). Quantifying and exploring camouflaging in men and women with autism
-  authors:
-  - MC Lai
-  publisher: Autism21690 702 (10.1177), 1362361316671012, 0
-  date: ''
-  year: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:tHtfpZlB6tUC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:2719c52743be6eea
   title: Integrated Neurobiology of Specific Syndromes and Treatments
   authors:
