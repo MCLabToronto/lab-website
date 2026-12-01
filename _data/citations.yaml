@@ -438,19 +438,21 @@
   authors:
   - A Lacroix
   - W Vallet
-  - M Lai
+  - MC Lai
   - D Langloys
   - M Pignard
   - J Brunelin
   - '...'
-  publisher: ''
+  publisher: OSF, 2026
   date: '2026-01-01'
   year: '2026'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tfJPoc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tfJPoc4AAAAJ:fPk4N6BV_jEC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:BJrgspguQaEC
   type: paper
   lab_members:
   - Adeline Lacroix
+  - Meng-Chuan Lai
   scholar_ids:
+  - G_U8QgMAAAAJ
   - tfJPoc4AAAAJ
 - id: scholar:257e0fff4ae707e3
   title: Needs assessment of medical curricula development for patients with physical, intellectual, and/or developmental disabilities or non-english language preferences
@@ -5468,7 +5470,7 @@
   publisher: Autism 25 (5), 1469-1480, 2021
   date: '2021-01-01'
   year: '2021'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:k8Z6L05lTy4C
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:k8Z6L05lTy4C
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -7368,7 +7370,7 @@
   publisher: Translational psychiatry 7 (4), e1090-e1090, 2017
   date: '2017-01-01'
   year: '2017'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:xtRiw3GOFMkC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:xtRiw3GOFMkC
   type: paper
   lab_members:
   - Meng-Chuan Lai
