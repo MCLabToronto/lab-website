@@ -465,7 +465,7 @@
   - E Lawrence
   - S Steffin
   - '...'
-  publisher: BMC Medical Education, 2026
+  publisher: BMC Medical Education 26 (1), 1943, 2026
   date: '2026-01-01'
   year: '2026'
   link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CCe8U1wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CCe8U1wAAAAJ:4TOpqqG69KYC
@@ -761,6 +761,24 @@
   date: '2026-01-01'
   year: '2026'
   link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:mel-f30kHHgC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
+- id: scholar:0a55fc100e451a29
+  title: 'Autism and ADHD prevalence estimates: balancing concerns about overdiagnosis with a history of under-detection'
+  authors:
+  - RL Moseley-Braund
+  - MM Barker
+  - S Bar Yehuda
+  - H Belcher
+  - J Benatov
+  - '...'
+  publisher: BMC medicine 24 (1), 694, 2026
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:hGdtkIFZdKAC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -2154,7 +2172,7 @@
   publisher: BMC Health Services Research 24 (1), 685, 2024
   date: '2024-01-01'
   year: '2024'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:sJsF-0ZLhtgC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:sJsF-0ZLhtgC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -4927,7 +4945,7 @@
   publisher: 'Biological Psychiatry: Cognitive Neuroscience and Neuroimaging 6 (8), 813-824, 2021'
   date: '2021-01-01'
   year: '2021'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:9Nmd_mFXekcC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:9Nmd_mFXekcC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -7495,7 +7513,7 @@
   publisher: Translational psychiatry 7 (4), e1099-e1099, 2017
   date: '2017-01-01'
   year: '2017'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:CHSYGLWDkRkC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:CHSYGLWDkRkC
   type: paper
   lab_members:
   - Meng-Chuan Lai
@@ -9103,7 +9121,7 @@
   publisher: ''
   date: ''
   year: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:yFnVuubrUp4C
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:yFnVuubrUp4C
   type: paper
   lab_members:
   - Meng-Chuan Lai
