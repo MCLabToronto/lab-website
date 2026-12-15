@@ -465,7 +465,7 @@
   - E Lawrence
   - S Steffin
   - '...'
-  publisher: BMC Medical Education 26 (1), 1943, 2026
+  publisher: BMC Medical Education, 2026
   date: '2026-01-01'
   year: '2026'
   link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CCe8U1wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CCe8U1wAAAAJ:4TOpqqG69KYC
@@ -622,6 +622,29 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
+  - tfJPoc4AAAAJ
+- id: scholar:df2f97fdeef27e19
+  title: 'Disproportionate mental health risks in autistic females: A rapid review with quantitative and narrative syntheses'
+  authors:
+  - A Lacroix
+  - CC Tzang
+  - JX Yu
+  - BK Jacob
+  - M Alexandrovsky
+  - A Winge-Breen
+  - '...'
+  publisher: Frontiers in Neuroendocrinology 80, 101229, 2026
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tfJPoc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tfJPoc4AAAAJ:70eg2SAEIzsC
+  type: paper
+  lab_members:
+  - Adeline Lacroix
+  - Meng-Chuan Lai
+  - Mishel Alexandrovsky
+  scholar_ids:
+  - G_U8QgMAAAAJ
+  - gc2EhSQAAAAJ
   - tfJPoc4AAAAJ
 - id: scholar:23da5664a21f2eb5
   title: 'Creating Calm Spaces in Cities Is Essential for Improving Accessibility for Autistic People: Participatory Research'
@@ -1615,29 +1638,6 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
-- id: scholar:df2f97fdeef27e19
-  title: 'Disproportionate mental health risks in autistic females: A rapid review with quantitative and narrative syntheses'
-  authors:
-  - A Lacroix
-  - CC Tzang
-  - JX Yu
-  - BK Jacob
-  - M Alexandrovsky
-  - A Winge-Breen
-  - '...'
-  publisher: Frontiers in Neuroendocrinology, 101229, 2025
-  date: '2025-01-01'
-  year: '2025'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:QUX0mv85b1cC
-  type: paper
-  lab_members:
-  - Adeline Lacroix
-  - Meng-Chuan Lai
-  - Mishel Alexandrovsky
-  scholar_ids:
-  - G_U8QgMAAAAJ
-  - gc2EhSQAAAAJ
-  - tfJPoc4AAAAJ
 - id: scholar:7aadf8e162c58201
   title: 'Differentiation of autistic adults’ perceptions of research by gender: a mixed methods exploration'
   authors:
@@ -9250,6 +9250,19 @@
   - Diana Peragine
   scholar_ids:
   - uzK3DLsAAAAJ
+- id: scholar:a39659c487c4d52b
+  title: material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you …
+  authors:
+  - MC Lai
+  publisher: surgery 11 (12), 14, 0
+  date: ''
+  year: ''
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:BmWJbWwHJAwC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
 - id: scholar:d8116ee679c97e66
   title: 'Manuscript type: Brief report'
   authors:
@@ -9280,7 +9293,7 @@
   publisher: ''
   date: ''
   year: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:ZzlSgRqYykMC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:ZzlSgRqYykMC
   type: paper
   lab_members:
   - Meng-Chuan Lai
