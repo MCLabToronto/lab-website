@@ -454,6 +454,25 @@
   scholar_ids:
   - G_U8QgMAAAAJ
   - tfJPoc4AAAAJ
+- id: scholar:e7d7c4e884989cba
+  title: 'Parsing autism heterogeneity: transcriptomic subgrouping of imaging-derived phenotypes in autism'
+  authors:
+  - J Leyhausen
+  - C Gurr
+  - LM Berg
+  - H Seelemeyer
+  - B Hermila
+  - T Schäfer
+  - '...'
+  publisher: 'Biological Psychiatry: Cognitive Neuroscience and Neuroimaging 11 (1), 80-90, 2026'
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:mKu_rENv82IC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
 - id: scholar:257e0fff4ae707e3
   title: Needs assessment of medical curricula development for patients with physical, intellectual, and/or developmental disabilities or non-english language preferences
   authors:
@@ -636,7 +655,7 @@
   publisher: Frontiers in Neuroendocrinology 80, 101229, 2026
   date: '2026-01-01'
   year: '2026'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tfJPoc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tfJPoc4AAAAJ:70eg2SAEIzsC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:QUX0mv85b1cC
   type: paper
   lab_members:
   - Adeline Lacroix
@@ -770,6 +789,21 @@
   - Adeline Lacroix
   scholar_ids:
   - tfJPoc4AAAAJ
+- id: scholar:cc30888ff1912367
+  title: 'Autism Diagnostic Assessments for Gender-Diverse Individuals: A Modified Delphi Study of Clinician Experts in the Fields of Autism and Gender Diversity'
+  authors:
+  - K Cooper
+  - AIR van der Miesen
+  - MC Lai
+  publisher: JAACAP open 4 (1), 68-89, 2026
+  date: '2026-01-01'
+  year: '2026'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:DrR-2ekChdkC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
 - id: scholar:ed50c51a6c4e8e7d
   title: 'Autism Diagnoses Before and After Pregnancy: A Retrospective Population-Based Cohort Study in Ontario, Canada'
   authors:
@@ -1302,25 +1336,6 @@
   - Adeline Lacroix
   scholar_ids:
   - tfJPoc4AAAAJ
-- id: scholar:e7d7c4e884989cba
-  title: 'Parsing autism heterogeneity: transcriptomic subgrouping of imaging-derived phenotypes in autism'
-  authors:
-  - J Leyhausen
-  - C Gurr
-  - LM Berg
-  - H Seelemeyer
-  - B Hermila
-  - T Schäfer
-  - '...'
-  publisher: 'Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 2025'
-  date: '2025-01-01'
-  year: '2025'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:mKu_rENv82IC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:25f11b38a0b745b9
   title: 'Parent outcomes following participation in cognitive behavior therapy for autistic children in a community setting: Parent mental health, mindful parenting, and parenting practices'
   authors:
@@ -1912,21 +1927,6 @@
   scholar_ids:
   - G_U8QgMAAAAJ
   - tfJPoc4AAAAJ
-- id: scholar:cc30888ff1912367
-  title: 'Autism Diagnostic Assessments for Gender-Diverse Individuals: A Modified Delphi Study of Clinician Experts in the Fields of Autism and Gender Diversity'
-  authors:
-  - K Cooper
-  - AIR van der Miesen
-  - MC Lai
-  publisher: JAACAP open, 2025
-  date: '2025-01-01'
-  year: '2025'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:DrR-2ekChdkC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:bba086994fd9889f
   title: 'Advancing health-care equity for autistic people: Mental health as a key priority'
   authors:
@@ -3038,6 +3038,23 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
+- id: scholar:93124f298d3ba7e7
+  title: 'Article reuse guidelines: sagepub. com/journals-permissions'
+  authors:
+  - S Earth
+  - K Wehrle
+  - M Kira
+  - UC Klehe
+  - G Hertel
+  publisher: Business & Society 63 (1), 60-107, 2024
+  date: '2024-01-01'
+  year: '2024'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:H_jBuBxbQIAC
+  type: paper
+  lab_members:
+  - Meng-Chuan Lai
+  scholar_ids:
+  - G_U8QgMAAAAJ
 - id: scholar:a2261e631c1bf19a
   title: 'Age-and Sex-Varying Incidence Patterns of Co-Occurring Mental Health and Neurodevelopmental Conditions in Autistic Children and Adolescents: Evidence from a Nationally …'
   authors:
@@ -4017,25 +4034,6 @@
   - Meng-Chuan Lai
   scholar_ids:
   - G_U8QgMAAAAJ
-- id: scholar:93124f298d3ba7e7
-  title: 'Article reuse guidelines: sagepub. com/journals-permissions'
-  authors:
-  - A Tint
-  - H Chung
-  - MC Lai
-  - R Balogh
-  - E Lin
-  - A Durbin
-  - Y Lunsky
-  publisher: Autism 27 (6), 1641-1657, 2023
-  date: '2023-01-01'
-  year: '2023'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:H_jBuBxbQIAC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:058fd23debb845f5
   title: 'A coping subscale for autistic children: Revisiting the dimensionality of the emotion regulation and social skills questionnaire'
   authors:
@@ -4688,11 +4686,13 @@
 - id: scholar:1facea8351ecfa68
   title: Diabetic patients with rosacea increase the risks of diabetic macular edema, dry eye disease, glaucoma, and cataract
   authors:
-  - MDFY Wang
-  - MDEYC Kang
-  - MDCH Liu
-  - MDCY Ng
-  - MSSC Shao
+  - FY Wang
+  - EYC Kang
+  - CH Liu
+  - CY Ng
+  - SC Shao
+  - ECC Lai
+  - WC Wu
   - '...'
   publisher: Asia-Pacific Journal of Ophthalmology 11 (6), 505-513, 2022
   date: '2022-01-01'
@@ -9250,19 +9250,6 @@
   - Diana Peragine
   scholar_ids:
   - uzK3DLsAAAAJ
-- id: scholar:a39659c487c4d52b
-  title: material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you …
-  authors:
-  - MC Lai
-  publisher: surgery 11 (12), 14, 0
-  date: ''
-  year: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:BmWJbWwHJAwC
-  type: paper
-  lab_members:
-  - Meng-Chuan Lai
-  scholar_ids:
-  - G_U8QgMAAAAJ
 - id: scholar:d8116ee679c97e66
   title: 'Manuscript type: Brief report'
   authors:
@@ -9293,7 +9280,7 @@
   publisher: ''
   date: ''
   year: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:ZzlSgRqYykMC
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=G_U8QgMAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=G_U8QgMAAAAJ:ZzlSgRqYykMC
   type: paper
   lab_members:
   - Meng-Chuan Lai
